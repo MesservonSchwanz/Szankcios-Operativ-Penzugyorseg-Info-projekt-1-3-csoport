@@ -1,0 +1,1 @@
+# Szankcios-Operativ-Penzugyorseg-Info-projekt-1-3-csoport
